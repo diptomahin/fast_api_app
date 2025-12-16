@@ -1,0 +1,12 @@
+{
+  "1": { "name": "Rahim", "roll": 223071101, "gender": "male", "b_year": 2003, "age": 22 },
+  "2": { "name": "Karim", "roll": 223071102, "gender": "male", "b_year": 2002, "age": 23 },
+  "3": { "name": "Hasan", "roll": 223071103, "gender": "male", "b_year": 2001, "age": 24 },
+  "4": { "name": "Nafis", "roll": 223071104, "gender": "male", "b_year": 2004, "age": 21 },
+  "5": { "name": "Sabbir", "roll": 223071105, "gender": "male", "b_year": 2003, "age": 22 },
+  "6": { "name": "Rafi", "roll": 223071106, "gender": "male", "b_year": 2002, "age": 23 },
+  "7": { "name": "Tanvir", "roll": 223071107, "gender": "male", "b_year": 2001, "age": 24 },
+  "8": { "name": "Arif", "roll": 223071108, "gender": "male", "b_year": 2004, "age": 21 },
+  "9": { "name": "Fahim", "roll": 223071109, "gender": "male", "b_year": 2003, "age": 22 },
+  "10": { "name": "Shakib", "roll": 223071110, "gender": "male", "b_year": 2002, "age": 23 }
+}
